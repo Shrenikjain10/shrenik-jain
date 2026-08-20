@@ -1,22 +1,129 @@
-# Hi, I'm Shrenik 👋
+# Hi, I'm Shrenik Jain 👋
 
-Master's student in **Electromobility at FAU Erlangen-Nürnberg** with hands-on experience in hardware testing, power electronics cooling, and test data evaluation.
+### Electromobility Engineer | Test & Validation | Sensorik & Messtechnik
 
- 🛠 Tech & Engineering Stack
-- **Hardware & Lab:** Thermal Management, PCB Validation, Sensor Integration, Multimeters, 3D Microscopy
-- **Languages & Scripting:** Python (pandas, numpy, matplotlib), C (Embedded / Arduino), MATLAB (basics)
-- **Tools & Environments:** Git / GitHub, LTSpice, Solid Edge, Simufact Forming, Linux / macOS
+I am an M.Sc. Electromobility student at FAU Erlangen-Nürnberg with a
+Bachelor's background in Automotive Engineering.
+
+My focus is on practical engineering problems involving:
+
+- 🔧 Hardware Testing & Validation
+- 📡 Sensorik & Messtechnik
+- 🚗 E-Mobility Systems
+- 📊 Measurement Data Analysis
+- 🧪 Experimental Testing
+- ⚙️ Test Automation
+- 💻 Python & C
+- 📈 MATLAB
+- 🔌 Electronics & Embedded Systems
+
+I enjoy turning engineering problems into measurable experiments,
+automated tests and data-driven conclusions.
 
 ---
 
- 📂 Featured Projects
-- **Thermal Resistance Network Simulator:** Python-based model to evaluate heat dissipation across semiconductor cooling paths (TIM, heatsinks, enclosures).
-- **Automated Test-Data Evaluation Tool:** Scripting automated pass/fail criteria and visual reporting from raw CSV sensor logs.
-- **Embedded Emergency Braking System (AEBS):** Mechatronic prototype integrating IR sensors, Arduino microcontroller, and C control logic.
+## 🔍 Current Focus
+
+I am currently looking for:
+
+- Werkstudent positions
+- Pflichtpraktikum
+- Master Thesis
+- Student Engineering roles
+
+especially in:
+
+**Test & Validation | Messtechnik | Sensorik | E-Mobility Hardware |
+Test Automation | Measurement Data Analysis**
 
 ---
 
-📫 Connect with Me
--
-- **Email:** shrenikde@gmail.com
-- **Location:** Fürth / Nürnberg, Germany
+## 🛠️ Technical Skills
+
+### Programming
+Python • C • MATLAB
+
+### Measurement & Testing
+Sensor Characterization • Data Acquisition • Test Setup Development
+• Experimental Testing • Measurement Data Analysis • Validation
+
+### Engineering
+Electromobility • Power Electronics • Battery Systems
+• Thermal Management • Automotive Systems
+
+### CAD / Simulation
+CATIA V5 • Solid Edge • Fusion 360 • ANSYS • Simufact Forming
+
+### Tools
+Git • GitHub • Linux • Excel
+
+---
+
+## 🚗 Engineering Experience
+
+### FAU – Chair of Manufacturing Technology
+Student Research Assistant
+
+- Experimental testing of technical assemblies
+- Mechanical and environmental testing
+- Measurement data analysis
+- 3D microscopy and surface roughness measurements
+- Simulation using Simufact Forming
+
+### FAU – FAPS
+Student Research Assistant
+
+- Thermal management of power electronics
+- PCB-to-housing thermal interfaces
+- Evaluation of cooling concepts
+- Analysis of thermal limits
+- Hardware-oriented engineering for e-mobility charging infrastructure
+
+---
+
+## 🔬 Selected Projects
+
+### 01 | Sensor Measurement & Validation
+Python-based measurement data analysis and sensor characterization.
+
+### 02 | Battery Measurement System
+Analysis of battery electrical behaviour using experimental measurement data.
+
+### 03 | E-Mobility Hardware Testing
+Test methodology for an automotive/e-mobility hardware system.
+
+### 04 | Automated Emergency Braking Prototype
+Arduino + C + IR sensor based prototype for obstacle detection and
+automated braking.
+
+---
+
+## 📊 Engineering Approach
+
+My typical workflow:
+
+Problem
+↓
+Test Requirement
+↓
+Measurement Setup
+↓
+Data Acquisition
+↓
+Python/MATLAB Analysis
+↓
+Validation
+↓
+Engineering Conclusion
+
+---
+
+## 📫 Contact
+
+📍 Nürnberg, Germany
+
+📧 shrenikde@gmail.com
+
+💼 [LinkedIn](YOUR_LINKEDIN_URL)
+
+📂 [GitHub Projects](YOUR_GITHUB_URL)
