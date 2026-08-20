@@ -124,6 +124,6 @@ Engineering Conclusion
 
 📧 shrenikde@gmail.com
 
-💼 [LinkedIn](YOUR_LINKEDIN_URL)
+💼 [LinkedIn](https://www.linkedin.com/in/shrenik-jain-99627720b/)
 
-📂 [GitHub Projects](YOUR_GITHUB_URL)
+
