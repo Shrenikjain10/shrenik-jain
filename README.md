@@ -1,6 +1,6 @@
 # Hi, I'm Shrenik Jain 👋
 
-### Electromobility Engineer | Test & Validation | Sensorik & Messtechnik
+### Engineering Systems | Testing & Validation | Measurement Technology |Automation | Data Analysis | Python
 
 I am an M.Sc. Electromobility student at FAU Erlangen-Nürnberg with a
 Bachelor's background in Automotive Engineering.
