@@ -8,7 +8,7 @@ Bachelor's background in Automotive Engineering.
 My focus is on practical engineering problems involving:
 
 - 🔧 Hardware Testing & Validation
-- 📡 Sensorik & Messtechnik
+- 📡 Sensorik & Messtechnik ( Sendor & Measurement Technology)
 - 🚗 E-Mobility Systems
 - 📊 Measurement Data Analysis
 - 🧪 Experimental Testing
@@ -27,7 +27,7 @@ automated tests and data-driven conclusions.
 I am currently looking for:
 
 - Werkstudent positions
-- Pflichtpraktikum
+- Pflichtpraktikum (Mandatory Internship)
 - Master Thesis
 - Student Engineering roles
 
