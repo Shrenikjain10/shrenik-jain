@@ -1,121 +1,73 @@
 # Hi, I'm Shrenik Jain 👋
+(💼 Student M.Sc. Electromobility @ FAU Erlangen| 📍Nürnberg, DE)
 
-### Engineering Systems | Testing & Validation | Measurement Technology |Automation | Data Analysis | Python
+### Engineering Systems | Testing & Validation | Measurement Technology |Automation | Data Analysis | Python | C 
 
-I am an M.Sc. Electromobility student at FAU Erlangen-Nürnberg with a
-Bachelor's background in Automotive Engineering.
+I validate whether hardware actually works the way it's supposed to — thermally, electrically, mechanically — and I build the tooling to prove it with data, not assumptions. 
 
-My focus is on practical engineering problems involving:
+ I am the engineer who proves whether the hardware someone else designed actually survives, performs, and can be trusted in the field.
 
-- 🔧 Hardware Testing & Validation
-- 📡 Sensorik & Messtechnik ( Sendor & Measurement Technology)
-- 🚗 E-Mobility Systems
-- 📊 Measurement Data Analysis
-- 🧪 Experimental Testing
-- ⚙️ Test Automation
-- 💻 Python & C
-- 📈 MATLAB
-- 🔌 Electronics & Embedded Systems
+### 🎯 What I Do (Hardware Testing ⨯ Data Analysis)
+*   🔥 **Thermal & Reliability Validation:** Evaluating power-electronics hardware, cooling concepts, PCB-to-housing thermal interfaces, and characterizing thermal limits.
+*   🔬 **Structured Experimental Testing:** Executing Design of Experiments (DoE), climatic chamber operations, 3D microscopy, surface-roughness measurements, and mechanical/environmental testing.
+*   🐍 **Test Automation & Data Analysis:** Writing Python scripts to turn raw test-bench logs into automated pass/fail evaluations, visualizations, and concrete engineering conclusions.
 
-I enjoy turning engineering problems into measurable experiments,
-automated tests and data-driven conclusions.
-
----
-
-## 🔍 Current Focus
-
-I am currently looking for:
-
-- Werkstudent positions
-- Pflichtpraktikum (Mandatory Internship)
-- Master Thesis
-- Student Engineering roles
-
-especially in:
-
-**Test & Validation | Messtechnik | Sensorik | E-Mobility Hardware |
-Test Automation | Measurement Data Analysis**
+### 🔍 Currently Looking For
+*   **Roles:** Werkstudent/Working student· Pflichtpraktikum/Mandatory Internship · Masterarbeit/Master thesis · Junior Test & Validation Engineer
+*   **Location:** All over Germany ( ready to move).
+*   **Target Domains:** 
+    *   🔋 Power electronics & thermal management (e-mobility charging, battery systems)
+    *   ⚙️ Industrial automation & drive technology (converters, inverters, motion control)
+    *   ⚡ Energy systems & grid infrastructure (HVDC, renewables, transformers)
+    *   🚆 Rail traction & heavy electrification
+    *   🩺 Medical device hardware (power units, thermal management)
+    *   📊 Test & measurement equipment / data acquisition systems
 
 ---
 
-## 🛠️ Technical Skills
+### 🏗️ Engineering Experience
 
-### Programming
-Python • C • MATLAB
+**Student Research Assistant — Chair of Power Electronics (FAPS), FAU Erlangen** *(08.2025–04.2026)*
+*   Validated the thermal performance of power-electronics hardware for e-mobility charging infrastructure.
+*   Evaluated cooling concepts and optimized PCB-to-metal-housing thermal interfaces.
+*   Sensor Data visualisation and analysis using Python (Pandas, Matplotlib)
+*   Conducted structured test series for thermal characterization to form the basis of reliability assessments.
 
-### Measurement & Testing
-Sensor Characterization • Data Acquisition • Test Setup Development
-• Experimental Testing • Measurement Data Analysis • Validation
-
-### Engineering
-Electromobility • Power Electronics • Battery Systems
-• Thermal Management • Automotive Systems
-
-### CAD / Simulation
-CATIA V5 • Solid Edge • Fusion 360 • ANSYS • Simufact Forming
-
-### Tools
-Git • GitHub • Linux • Excel
+**Student Research Assistant — Chair of Manufacturing Technology (LFT), FAU Erlangen** *(02.2025–07.2025)*
+*   Executed mechanical and environmental testing of assemblies under realistic load conditions.
+*   Performed 3D microscopy, surface-roughness measurements, and process simulations (Simufact Forming).
+*   Automated the evaluation and reporting of measurement data.
 
 ---
 
-## 🚗 Engineering Experience
+### 🧪 Selected Projects (IN PROGRESS)
+*Each project links to a full repository including methodology, code, and results.*
 
-### FAU – Chair of Manufacturing Technology
-Student Research Assistant
-
-- Experimental testing of technical assemblies
-- Mechanical and environmental testing
-- Measurement data analysis
-- 3D microscopy and surface roughness measurements
-- Simulation using Simufact Forming
-
-### FAU – FAPS
-Student Research Assistant
-
-- Thermal management of power electronics
-- PCB-to-housing thermal interfaces
-- Evaluation of cooling concepts
-- Analysis of thermal limits
-- Hardware-oriented engineering for e-mobility charging infrastructure
+*   🌡️ **01 | Thermal Resistance Network Model for Power-Electronics Cooling**
+    *   Python model of a junction → case → heatsink → ambient thermal path to evaluate cooling-concept trade-offs. Validated against datasheet reference values. 
+    *   **Stack:** `Python` · `numpy` · `matplotlib` | 
+*   📈 **02 | Automated Test-Data Evaluation Tool**
+    *   Ingests test-bench/sensor log data, applies pass/fail thresholds, and auto-generates summary reports with plots to mirror real lab workflows. 
+    *   **Stack:** `Python` · `pandas` · `matplotlib` | 
+*   🎯 **03 | Sensor Characterization & Measurement Validation**
+    *   Structured characterization of sensor output (PT100/IR) against reference conditions, with statistical evaluation of measurement accuracy and repeatability. 
+    *   **Stack:** `Python` · `pandas` | 
+*   🛑 **04 | Automated Emergency Braking System (Bachelor's)**
+    *   End-to-end mechatronic system: IR-sensor obstacle detection, microcontroller integration, and real-time braking logic. 
+    *   **Stack:** `C` · `Arduino IDE` · `Solid Edge` | 
 
 ---
 
-## 🔬 Selected Projects
-
-### 01 | Sensor Measurement & Validation
-Python-based measurement data analysis and sensor characterization.
-
-### 02 | Battery Measurement System
-Analysis of battery electrical behaviour using experimental measurement data.
-
-### 03 | E-Mobility Hardware Testing
-Test methodology for an automotive/e-mobility hardware system.
-
-### 04 | Automated Emergency Braking Prototype
-Arduino + C + IR sensor based prototype for obstacle detection and
-automated braking.
+### 🛠️ Technical Skills
+*   💻 **Programming & Data:** Python (pandas, matplotlib) · C · MATLAB (basic) · Git/GitHub · Linux
+*   📏 **Hardware Testing:** Thermal characterization · Sensor integration (PT100/IR) · DoE · Climatic chambers · 3D microscopy · Data acquisition
+*   🧠 **Engineering Domains:** Power electronics · Thermal management · Battery systems · AVT (Aufbau- und Verbindungstechnik) 
+*   📐 **CAD & Simulation:** CATIA V5 · Solid Edge · Fusion 360 · Simufact Forming · ANSYS
 
 ---
 
-## 📊 Engineering Approach
-
-My typical workflow:
-
-Problem
-↓
-Test Requirement
-↓
-Measurement Setup
-↓
-Data Acquisition
-↓
-Python/MATLAB Analysis
-↓
-Validation
-↓
-Engineering Conclusion
-
+### 📊 How I Approach a Problem
+`Problem ➔ Test Requirement ➔ Measurement Setup ➔ Data Acquisition ➔ Python Analysis ➔ Validation ➔ Engineering Conclusion`
 ---
 
 ## 📫 Contact
