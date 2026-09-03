@@ -1,5 +1,5 @@
 # Hi, I'm Shrenik Jain 👋
-(💼 Student M.Sc. Electromobility @ FAU Erlangen| 📍Nürnberg, DE)
+
 
 ### Engineering Systems | Testing & Validation | Measurement Technology |Automation | Data Analysis | Python | C 
 
